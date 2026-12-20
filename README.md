@@ -1,31 +1,16 @@
 # RAPTURE HQ
 
-Personal workspace of RAPTURE — a compact page for selected projects, development links and contact platforms.
-
-## Contents
-
-- `index.html` — the complete static website.
-- No build step, package manager or external JavaScript dependencies are required.
-- The page is responsive and uses inline SVG for its geometric mark.
+RAPTURE HQ is the personal home page of RAPTURE — a compact place to discover selected projects and find official contact links.
 
 ## Projects
 
-- **GERYON RECON** — modular technical reconnaissance and open-source information project.
-- **IRIS** — cross-platform, read-only system and network information utility.
+- **GERYON RECON** — an independent modular research and reconnaissance project.
+- **IRIS** — a cross-platform, read-only system and network information utility.
 
-## Run locally
+## Website
 
-Open `index.html` in a modern browser. The site is self-contained.
-
-## Deploy with GitHub Pages
-
-1. Open the repository **Settings → Pages**.
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Choose branch `main` and folder `/(root)`.
-4. Save and wait for the Pages deployment to finish.
-
-The site entry point is `index.html` at the repository root.
+The site is a self-contained static page built with HTML, CSS and inline SVG. It requires no build tools, package manager or external runtime dependencies.
 
 ## License
 
-RAPTURE HQ is released under the [MIT License](LICENSE). See the `LICENSE` file for the full license text.
+Released under the [MIT License](LICENSE).
