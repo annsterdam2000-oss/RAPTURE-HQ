@@ -28,4 +28,4 @@ The site entry point is `index.html` at the repository root.
 
 ## License
 
-No license has been assigned yet. All rights remain with the author unless a license is added to this repository.
+RAPTURE HQ is released under the [MIT License](LICENSE). See the `LICENSE` file for the full license text.
